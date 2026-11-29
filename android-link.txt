@@ -1,10 +1,10 @@
 =======================================================
 CLOUD ANDROID - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://gravity-gospel-maintain-workstation.trycloudflare.com/vnc.html?autoconnect=true&resize=scale
+URL       : https://metabolism-backing-based-counting.trycloudflare.com/vnc.html?autoconnect=true&resize=scale
 Device    : Pixel 6 (Android 14, x86_64)
 Config    : 4GB RAM / 4 cores / KVM / SwiftShader
 ADB       : docker exec android adb ...
 Host      : trycloudflare
-Created   : 2026-11-28 22:10:08 UTC
+Created   : 2026-11-29 05:10:29 UTC
 =======================================================
